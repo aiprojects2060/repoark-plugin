@@ -1,0 +1,29 @@
+{
+  "name": "repoark",
+  "owner": {
+    "name": "Repoark"
+  },
+  "metadata": {
+    "description": "The Repoark plugin for Claude: your private server for code and AI models.",
+    "version": "1.2.0"
+  },
+  "plugins": [
+    {
+      "name": "repoark",
+      "source": "./repoark",
+      "description": "Search code, read repositories and merge requests, find AI models, make repositories and commit in your in-house Repoark server, and copy repositories to GitHub. Press Connect, then authorise the app in Repoark. An Owner chooses which changes wait until a person approves them.",
+      "version": "1.2.0",
+      "category": "development",
+      "keywords": [
+        "repoark",
+        "git",
+        "code search",
+        "commit",
+        "merge requests",
+        "github copy",
+        "ai models",
+        "offline"
+      ]
+    }
+  ]
+}

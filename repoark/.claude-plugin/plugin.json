@@ -1,0 +1,25 @@
+{
+  "name": "repoark",
+  "displayName": "Repoark",
+  "version": "1.2.0",
+  "description": "Search code, read repositories and merge requests, find AI models, make repositories and commit in your in-house Repoark server, and copy repositories to GitHub. Press Connect, then authorise the app in Repoark. An Owner chooses which changes wait until a person approves them.",
+  "author": {
+    "name": "Repoark"
+  },
+  "keywords": [
+    "repoark",
+    "git",
+    "code search",
+    "commit",
+    "merge requests",
+    "github copy",
+    "ai models",
+    "offline"
+  ],
+  "mcpServers": {
+    "repoark": {
+      "type": "http",
+      "url": "http://localhost:7070/mcp"
+    }
+  }
+}
